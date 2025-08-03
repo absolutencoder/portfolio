@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ariel Karsh - Selected Works 2011–2025</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Helvetica', 'Arial', sans-serif;
+            line-height: 1.4;
+            color: #000;
+            background: #fff;
+            font-weight: 400;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 60px 40px;
+        }
+
+        .header {
+            margin-bottom: 80px;
+        }
+
+        .artist-name {
+            font-size: 3rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            margin-bottom: 5px;
+            color: #000;
+            text-transform: uppercase;
+        }
+
+        .subtitle {
+            font-size: 1rem;
+            color: #000;
+            font-weight: 400;
+            letter-spacing: 0.05em;
+        }
+
+        .project {
+            margin-bottom: 100px;
+            border-top: 3px solid #ff6600;
+            padding-top: 40px;
+        }
+
+        .project-meta {
+            display: grid;
+            grid-template-columns: 100px 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+            align-items: start;
+        }
+
+        .project-year {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #ff6600;
+            line-height: 1;
+        }
+
+        .project-info {
+            padding-top: 8px;
+        }
+
+        .project-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: #000;
+            text-transform: uppercase;
+            letter-spacing: 0.02em;
+        }
+
+        .project-location {
+            font-size: 0.95rem;
+            color: #000;
+            font-weight: 400;
+        }
+
+        .project-description {
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 40px;
+            color: #fff;
+            max-width: 700px;
+            background: #000;
+            padding: 30px;
+        }
+
+        .image-grid {
+            display: grid;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .grid-single {
+            grid-template-columns: 1fr;
+        }
+
+        .grid-two {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        .placeholder-img {
+            background: #000;
+            height: 280px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 0.9rem;
+            font-weight: 400;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .video-links {
+            display: flex;
+            gap: 0;
+            margin-bottom: 30px;
+        }
+
+        .video-link {
+            display: block;
+            padding: 12px 24px;
+            background: #ff6600;
+            color: #fff;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            border-right: 2px solid #fff;
+            transition: background-color 0.2s ease;
+        }
+
+        .video-link:last-child {
+            border-right: none;
+        }
+
+        .video-link:hover {
+            background: #000;
+        }
+
+        .technical-note {
+            background: #000;
+            color: #fff;
+            padding: 30px;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            margin-top: 20px;
+        }
+
+        .technical-note a {
+            color: #ff6600;
+            text-decoration: none;
+        }
+
+        .technical-note a:hover {
+            color: #fff;
+        }
+
+        .section-divider {
+            width: 100%;
+            height: 2px;
+            background: #ff6600;
+            margin: 80px 0;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 20px;
+            }
+
+            .project-meta {
+                grid-template-columns: 80px 1fr;
+                gap: 20px;
+            }
+
+            .project-year {
+                font-size: 2rem;
+            }
+
+            .artist-name {
+                font-size: 2.2rem;
+            }
+
+            .grid-two {
+                grid-template-columns: 1fr;
+            }
+
+            .video-links {
+                flex-direction: column;
+            }
+
+            .video-link {
+                border-right: none;
+                border-bottom: 2px solid #fff;
+            }
+
+            .video-link:last-child {
+                border-bottom: none;
+            }
+        }
+
+        /* Typography emphasis */
+        .project-title {
+            line-height: 1.2;
+        }
+
+        .functional-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 2px;
+            background: #ff6600;
+            padding: 2px;
+            margin-bottom: 30px;
+        }
+
+        .functional-grid .placeholder-img {
+            height: 200px;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="artist-name">ARIEL KARSH</h1>
+            <p class="subtitle">SELECTED WORKS 2011–2025</p>
+        </header>
+
+        <!-- 2025 Installation -->
+        <div class="project">
+            <div class="project-meta">
+                <div class="project-year">2025</div>
+                <div class="project-info">
+                    <h3 class="project-title">Variations for Swing Assembly<br>in 3rd Configuration</h3>
+                    <p class="project-location">Musrara Mix, Jerusalem</p>
+                </div>
+            </div>
+            <div class="image-grid grid-single">
+                <div class="placeholder-img">MAIN INSTALLATION VIEW<br>CABLE NETWORK ON FLOOR</div>
+            </div>
+            <div class="image-grid grid-two">
+                <div class="placeholder-img">PERFORMANCE VIEW<br>RED LIGHTING 01</div>
+                <div class="placeholder-img">PERFORMANCE VIEW<br>RED LIGHTING 02</div>
+            </div>
+            <div class="video-links">
+                <a href="#" class="video-link">VIDEO 01</a>
+                <a href="#" class="video-link">VIDEO 02</a>
+                <a href="#" class="video-link">VIDEO 03</a>
+            </div>
+            <p class="project-description">
+                A suspended object rotates through electromagnetic forces, emitting a magnetic field captured by a network of cables on the floor. A living system of movement and sound—the third iteration of the oscillation system.
+            </p>
+        </div>
+
+        <!-- 2022 Installation -->
+        <div class="project">
+            <div class="project-meta">
+                <div class="project-year">2022</div>
+                <div class="project-info">
+                    <h3 class="project-title">Fishing Hertz</h3>
+                    <p class="project-location">Bat Yam Museum of Art</p>
+                </div>
+            </div>
+            <div class="image-grid grid-two">
+                <div class="placeholder-img">CONTROL SETUP<br>INTERFACE & PROCESSING</div>
+                <div class="placeholder-img">MUSEUM INSTALLATION<br>OVERVIEW</div>
+            </div>
+            <div class="image-grid grid-single">
+                <div class="placeholder-img">VERTICAL CABLE INSTALLATION<br>MULTI-LEVEL CONFIGURATION</div>
+            </div>
+            <div class="video-links">
+                <a href="#" class="video-link">VIDEO</a>
+            </div>
+            <p class="project-description">
+                Second version of the oscillation system. A system combining manual movement and real-time sound generation, exploring the relationship between physical gesture and electromagnetic response.
+            </p>
+        </div>
+
+        <!-- 2014 Installation -->
+        <div class="project">
+            <div class="project-meta">
+                <div class="project-year">2014</div>
+                <div class="project-info">
+                    <h3 class="project-title">Suspended. Animation.</h3>
+                    <p class="project-location">Arbyte Gallery, Hackney Wick, London</p>
+                </div>
+            </div>
+            <div class="image-grid grid-single">
+                <div class="placeholder-img">FLOOR INSTALLATION<br>CABLE NETWORK WITH CENTRAL MECHANISM</div>
+            </div>
+            <div class="video-links">
+                <a href="#" class="video-link">VIDEO 01</a>
+                <a href="#" class="video-link">VIDEO 02</a>
+            </div>
+            <p class="project-description">
+                The original and most raw version of the "Oscillation Array" where a deconstructed amplifier transmits signals through cables to a suspended coil above.
+            </p>
+        </div>
+
+        <!-- 2012 Installation -->
+        <div class="project">
+            <div class="project-meta">
+                <div class="project-year">2012</div>
+                <div class="project-info">
+                    <h3 class="project-title">Integrated Spirits</h3>
+                    <p class="project-location">Gallery Arbeit, London<br>Thickear Collective Sound Art Exhibition</p>
+                </div>
+            </div>
+            <div class="image-grid grid-single">
+                <div class="placeholder-img">ELECTRONIC DEVICE ARRAY<br>SENSORS & INTERFACES</div>
+            </div>
+            <div class="image-grid grid-single">
+                <div class="placeholder-img">CIRCUIT DETAIL<br>CUSTOM ELECTRONICS</div>
+            </div>
+            <p class="project-description">
+                Investigation of internal dialogue between electronic devices—performance between flickering fluorescent light, optical sensor, and iPod. Examination of hidden technological communication protocols.
+            </p>
+        </div>
+
+        <!-- 2011 Video Works -->
+        <div class="project">
+            <div class="project-meta">
+                <div class="project-year">2011</div>
+                <div class="project-info">
+                    <h3 class="project-title">Versus Populum:<br>A Soundman's Public Address</h3>
+                    <p class="project-location">London College of Communication</p>
+                </div>
+            </div>
+            <div class="image-grid grid-single">
+                <div class="placeholder-img">VIDEO STILL<br>"BALANCED INPUT" DIAGRAM</div>
+            </div>
+            <div class="video-links">
+                <a href="#" class="video-link">VIDEO</a>
+            </div>
+            <p class="project-description">
+                Multi-channel video work overlaying slapstick onto documentation of real events. Giving voice to electronic components not meant to be heard. Sound exceeding its function takes over narrative structure.
+            </p>
+        </div>
+
+        <div class="project">
+            <div class="project-meta">
+                <div class="project-year">2011</div>
+                <div class="project-info">
+                    <h3 class="project-title">Extended Spirits</h3>
+                    <p class="project-location">'Programme Currency', London</p>
+                </div>
+            </div>
+            <div class="image-grid grid-single">
+                <div class="placeholder-img">DOMESTIC SPACE INSTALLATION<br>ELECTRONIC EQUIPMENT ARRAY</div>
+            </div>
+            <div class="video-links">
+                <a href="#" class="video-link">VIDEO</a>
+            </div>
+            <p class="project-description">
+                Documentation of electromagnetic creation examining internal operation of electrical devices as space separate from physical environment in which they operate.
+            </p>
+        </div>
+
+        <div class="section-divider"></div>
+        <div style="text-align: center; margin-top: 40px;">
+            <p style="font-size: 0.9rem; color: #000; margin-bottom: 10px;">MUSIC:</p>
+            <a href="https://soundcloud.com/sht" style="color: #ff6600; text-decoration: none; font-weight: 700;">https://soundcloud.com/sht</a>
+        </div>
+    </div>
+</body>
+</html>
